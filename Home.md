@@ -2,14 +2,24 @@ Welcome to the Waydir wiki!
 
 windows generators
 
-[3d-model-iges.json](https://github.com/user-attachments/files/32969265/3d-model-iges.json)
-[3d-model-step.json](https://github.com/user-attachments/files/32969266/3d-model-step.json)
-[3d-model.json](https://github.com/user-attachments/files/32969268/3d-model.json)
-[comsol-mph.json](https://github.com/user-attachments/files/32969269/comsol-mph.json)
-[office-thumbnail.json](https://github.com/user-attachments/files/32969272/office-thumbnail.json)
-[pdf-page.json](https://github.com/user-attachments/files/32969273/pdf-page.json)
-[svg-preview.json](https://github.com/user-attachments/files/32969274/svg-preview.json)
-[video-thumbnail.json](https://github.com/user-attachments/files/32969275/video-thumbnail.json)
+[3d-model-iges.json](https://github.com/user-attachments/files/33381604/3d-model-iges.json)
+[3d-model-step.json](https://github.com/user-attachments/files/33381606/3d-model-step.json)
+[3d-model.json](https://github.com/user-attachments/files/33381607/3d-model.json)
+[comsol-mph.json](https://github.com/user-attachments/files/33381608/comsol-mph.json)
+[ico-preview.json](https://github.com/user-attachments/files/33381609/ico-preview.json)
+[office-thumbnail.json](https://github.com/user-attachments/files/33381610/office-thumbnail.json)
+[pdf-page.json](https://github.com/user-attachments/files/33381612/pdf-page.json)
+[svg-preview.json](https://github.com/user-attachments/files/33381613/svg-preview.json)
+[video-thumbnail.json](https://github.com/user-attachments/files/33381614/video-thumbnail.json)
+
+windows launchers
+
+[f3d-iges.json](https://github.com/user-attachments/files/33381644/f3d-iges.json)
+[f3d-step.json](https://github.com/user-attachments/files/33381645/f3d-step.json)
+[quick-look-window.json](https://github.com/user-attachments/files/33381646/quick-look-window.json)
+[winxmerge-compare.json](https://github.com/user-attachments/files/33381647/winxmerge-compare.json)
+[winxmerge-files.json](https://github.com/user-attachments/files/33381648/winxmerge-files.json)
+
 
 
 linux generators
